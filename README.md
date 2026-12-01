@@ -28,40 +28,9 @@ Yêu cầu: Node.js `20.19+` hoặc `22.12+`.
 
 ```bash
 npm install
-cp .env.example .env    # Windows PowerShell: Copy-Item .env.example .env
+cp .env.example .env
 npm run dev
 ```
-
-Mở địa chỉ Vite in ra (mặc định `http://localhost:5173`).
-
-### Cấu hình `.env`
-
-| Biến | Giá trị mặc định |
-| --- | --- |
-| `VITE_WEATHER_API_URL` | `https://api.open-meteo.com/v1` |
-| `VITE_GEOCODING_API_URL` | `https://geocoding-api.open-meteo.com/v1` |
-| `VITE_REVERSE_GEOCODING_API_URL` | `https://api.bigdatacloud.net/data` |
-
-Để hiển thị tên địa điểm, tọa độ của người dùng được gửi tới [BigDataCloud](https://www.bigdatacloud.com/) (API miễn phí, chỉ dùng cho vị trí hiện tại của thiết bị lấy từ trình duyệt).
-
-- Khởi động lại `npm run dev` sau khi sửa `.env`.
-- `.env` đã nằm trong `.gitignore`. Biến `VITE_*` vẫn hiển thị trong mã phía trình duyệt, vì vậy không đặt khóa bí mật ở đây.
-
-### Lệnh khác
-
-```bash
-npm run build     # Build production vào thư mục dist/
-npm run preview   # Xem thử bản build
-npm run lint      # Kiểm tra mã nguồn
-```
-
-## Deploy lên Vercel
-
-1. Đẩy mã nguồn lên GitHub và import repository vào Vercel.
-2. Trong **Settings → Environment Variables**, thêm ba biến ở bảng trên (bắt buộc, vì `.env` không được đẩy lên Git).
-3. Deploy. Nếu thêm biến sau lần deploy đầu, hãy **Redeploy** để có hiệu lực.
-
-Cấu hình build và cache đã có sẵn trong `vercel.json`.
 
 ## Cấu trúc thư mục
 
@@ -86,21 +55,3 @@ src/
 │   ├── components/  hooks/  services/  styles/  utils/
 └── main.jsx, App.jsx
 ```
-
-Bên trong một chức năng (chỉ tạo folder khi cần):
-
-| Thành phần | Nội dung |
-| --- | --- |
-| `components/` | Giao diện |
-| `styles/` | CSS |
-| `hooks/` | State và logic React |
-| `utils/` | Hàm xử lý thuần |
-| `services/` | Gọi API |
-| `index.js` | Những gì chức năng cho bên ngoài sử dụng |
-
-Quy ước:
-
-- Bên ngoài chỉ import qua `index.js`, ví dụ `import { SearchBar } from '@/features/search'`.
-- Các chức năng không import lẫn nhau; `dashboard` là nơi ghép chúng lại. Phần dùng chung đặt trong `shared/`.
-- `@` là alias của `src/` (khai báo trong `vite.config.js` và `jsconfig.json`).
-- Icon thời tiết là ảnh pixel trong `src/assets/icons` (khai báo ở `shared/utils/weatherIconSources.js`); icon giao diện lấy từ [lucide-react](https://lucide.dev/icons/).
