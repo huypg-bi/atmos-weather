@@ -1,0 +1,59 @@
+.loading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-gap);
+}
+
+.loading__message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.skeleton {
+  background: linear-gradient(
+      100deg,
+      transparent 30%,
+      var(--glass-bg-hover) 50%,
+      transparent 70%
+    )
+    var(--glass-bg);
+  background-size: 200% 100%;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  animation: shimmer 1.4s linear infinite;
+}
+
+.skeleton--current {
+  height: 370px;
+}
+
+.skeleton--hourly {
+  height: 240px;
+}
+
+.skeleton--daily {
+  height: 460px;
+}
+
+.skeleton--details {
+  height: 280px;
+}
+
+@media (max-width: 639px) {
+  .skeleton--details {
+    height: var(--control-height);
+    border-radius: var(--radius-pill);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}

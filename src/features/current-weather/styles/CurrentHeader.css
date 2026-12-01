@@ -1,0 +1,30 @@
+.current-header {
+  align-self: stretch;
+}
+
+.current-header__city {
+  /* Chừa đều hai bên để tên vẫn nằm giữa và không đè lên nút ở góc */
+  padding: 0 calc(var(--control-height) + var(--space-1));
+  font-size: var(--font-xl);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.current-header__meta {
+  color: var(--color-text-muted);
+  font-size: var(--font-sm);
+}
+
+.current-header__caption {
+  color: var(--color-accent);
+  font-size: var(--font-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.current-header__action {
+  position: absolute;
+  top: var(--card-padding);
+  right: var(--card-padding);
+}

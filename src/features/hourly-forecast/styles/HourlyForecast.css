@@ -1,0 +1,40 @@
+.hourly {
+  min-width: 0;
+  /* Bề rộng mỗi cột tính theo bề rộng khối này */
+  container-type: inline-size;
+}
+
+.hourly__scroller {
+  overflow-x: auto;
+  padding: var(--space-2) 0;
+  scroll-snap-type: x proximity;
+  scrollbar-color: var(--glass-border) transparent;
+  scrollbar-width: thin;
+}
+
+.hourly__track {
+  position: relative;
+  width: max-content;
+}
+
+.hourly__list {
+  position: relative;
+  display: flex;
+}
+
+/* Mobile: khoảng 6 giờ trên một màn hình */
+.hourly__track {
+  --hour-column: max(56px, calc(100cqw / 6));
+}
+
+@container (min-width: 560px) {
+  .hourly__track {
+    --hour-column: calc(100cqw / 8);
+  }
+}
+
+@container (min-width: 900px) {
+  .hourly__track {
+    --hour-column: calc(100cqw / 12);
+  }
+}

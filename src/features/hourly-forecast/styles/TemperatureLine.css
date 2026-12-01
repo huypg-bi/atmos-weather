@@ -1,0 +1,22 @@
+.temperature-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.temperature-line__path {
+  fill: none;
+  stroke: var(--color-chart-line);
+  stroke-width: 1.5;
+  /* Giữ nét mảnh đều khi SVG bị kéo giãn theo chiều ngang */
+  vector-effect: non-scaling-stroke;
+}
+
+.temperature-line__stop {
+  stop-color: var(--color-chart-fill);
+}
+
+.temperature-line__stop--end {
+  stop-opacity: 0;
+}

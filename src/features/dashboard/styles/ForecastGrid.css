@@ -1,0 +1,28 @@
+/* Một cột: hiện tại -> 24 giờ -> 7 ngày -> thông số */
+.forecast-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--layout-gap);
+}
+
+.forecast-grid--ready {
+  transition: opacity var(--transition);
+  animation: fade-in 0.4s ease;
+}
+
+.forecast-grid--updating {
+  opacity: 0.55;
+}
+
+.forecast-grid > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+
+@keyframes fade-in {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}

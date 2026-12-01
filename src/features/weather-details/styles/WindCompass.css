@@ -1,0 +1,29 @@
+.wind-compass {
+  position: absolute;
+  right: var(--space-3);
+  bottom: 40px;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+}
+
+.wind-compass__north {
+  position: absolute;
+  top: 1px;
+  color: var(--color-text-muted);
+  font-size: 0.5625rem;
+}
+
+.wind-compass__arrow {
+  color: var(--color-accent);
+  transition: transform 0.6s ease;
+}
+
+@media (max-width: 359px) {
+  .wind-compass {
+    display: none;
+  }
+}

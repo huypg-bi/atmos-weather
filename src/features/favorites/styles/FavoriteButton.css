@@ -1,0 +1,21 @@
+.favorite-button {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: var(--control-height);
+  height: var(--control-height);
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  color: var(--color-text-muted);
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+
+.favorite-button:hover {
+  background: var(--glass-bg-hover);
+}
+
+.favorite-button--active {
+  color: var(--color-sun);
+}

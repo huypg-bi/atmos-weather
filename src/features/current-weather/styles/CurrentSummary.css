@@ -1,0 +1,8 @@
+.current-summary__description {
+  font-size: var(--font-lg);
+  font-weight: 600;
+}
+
+.current-summary__detail {
+  color: var(--color-text-muted);
+}

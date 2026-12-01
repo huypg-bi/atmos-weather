@@ -1,0 +1,7 @@
+.weather-icon {
+  display: block;
+  flex-shrink: 0;
+  object-fit: contain;
+  /* Chế độ tối cần viền sáng để nét tím đậm của icon không chìm vào nền */
+  filter: var(--weather-icon-filter);
+}

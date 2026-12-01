@@ -1,0 +1,49 @@
+/* Mobile: video nằm trên, thông tin nằm dưới */
+.current {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+  overflow: hidden;
+}
+
+.current__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+/* Video phủ kín ô, không tự làm ô cao thêm */
+.current__media > * {
+  position: absolute;
+  inset: 0;
+}
+
+.current__info {
+  /* Mốc định vị cho nút lưu yêu thích ở góc phải */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--card-padding);
+  text-align: center;
+}
+
+/* Tablet và Desktop: video bên trái, thông tin bên phải */
+@media (min-width: 720px) {
+  .current {
+    grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr);
+  }
+
+  .current__media {
+    aspect-ratio: auto;
+    min-height: 320px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .current__media {
+    min-height: 370px;
+  }
+}

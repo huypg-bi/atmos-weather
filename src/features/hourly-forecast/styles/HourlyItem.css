@@ -1,0 +1,44 @@
+.hourly-item {
+  display: flex;
+  flex: 0 0 var(--hour-column);
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  scroll-snap-align: start;
+}
+
+.hourly-item__time {
+  font-size: var(--font-md);
+  white-space: nowrap;
+}
+
+.hourly-item__rain {
+  color: var(--color-rain);
+  font-size: var(--font-sm);
+  font-weight: 500;
+}
+
+.hourly-item__plot {
+  position: relative;
+  align-self: stretch;
+}
+
+.hourly-item__temperature {
+  position: absolute;
+  top: calc(var(--point-y) - 40px);
+  left: 50%;
+  font-size: var(--font-lg);
+  transform: translateX(-50%);
+}
+
+.hourly-item__dot {
+  position: absolute;
+  top: var(--point-y);
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  background: var(--color-text);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--color-chart-fill);
+  transform: translate(-50%, -50%);
+}

@@ -1,0 +1,155 @@
+:root {
+  color-scheme: dark;
+
+  /* Nền khí quyển - mặc định là ban đêm */
+  --bg-top: #0b1226;
+  --bg-bottom: #1b2752;
+  --bg-glow: rgb(110 132 255 / 28%);
+
+  /* Màu chữ và điểm nhấn */
+  --color-text: #f3f6ff;
+  --color-text-muted: #b4c0de;
+  --color-accent: #7cc4ff;
+  --color-accent-contrast: #07142b;
+  --color-danger: #ff8f8f;
+  --color-surface: #172142;
+  --color-chart-line: rgb(255 255 255 / 55%);
+  --color-chart-fill: rgb(255 255 255 / 20%);
+
+  /* Thời tiết */
+  --color-sun: #ffc857;
+  --color-rain: #7cc4ff;
+  --weather-icon-filter: brightness(1.2) drop-shadow(0 0 0.5px #fff)
+    drop-shadow(0 0 1px rgb(255 255 255 / 90%));
+
+  /* Glassmorphism */
+  --glass-bg: rgb(255 255 255 / 7%);
+  --glass-bg-hover: rgb(255 255 255 / 13%);
+  --glass-border: rgb(255 255 255 / 14%);
+  --glass-blur: 18px;
+  --shadow-md: 0 10px 30px rgb(3 8 24 / 25%);
+  --shadow-lg: 0 20px 50px rgb(3 8 24 / 50%);
+
+  /* Khoảng cách */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+
+  /* Bo góc */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Chữ */
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.25rem;
+  --font-xl: 1.5rem;
+  --font-2xl: 2rem;
+
+  /* Bố cục */
+  --layout-max-width: 1120px;
+  --layout-padding: var(--space-4);
+  --layout-gap: var(--space-3);
+  --card-padding: var(--space-4);
+  --control-height: 46px;
+
+  --transition: 0.2s ease;
+  --z-dropdown: 20;
+  --z-progress: 30;
+}
+
+/* Tông nền đổi theo thời tiết (gán vào thẻ <html>) */
+:root[data-theme='clear'] {
+  --bg-top: #0d3b6e;
+  --bg-bottom: #1d6598;
+  --bg-glow: rgb(255 196 87 / 28%);
+  --color-surface: #123f68;
+}
+
+:root[data-theme='cloudy'] {
+  --bg-top: #232f45;
+  --bg-bottom: #46587a;
+  --bg-glow: rgb(200 215 245 / 18%);
+  --color-surface: #2b3953;
+}
+
+:root[data-theme='rain'] {
+  --bg-top: #0e1c2e;
+  --bg-bottom: #234663;
+  --bg-glow: rgb(90 170 230 / 22%);
+  --color-surface: #172d45;
+}
+
+:root[data-theme='storm'] {
+  --bg-top: #140f26;
+  --bg-bottom: #33285a;
+  --bg-glow: rgb(170 130 255 / 24%);
+  --color-surface: #231b40;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --layout-padding: var(--space-5);
+    --layout-gap: var(--space-4);
+    --card-padding: var(--space-5);
+  }
+}
+
+/* ===== Chế độ sáng (data-mode do nút sáng / tối gán vào thẻ <html>) ===== */
+:root[data-mode='light'] {
+  color-scheme: light;
+
+  --bg-top: #cdd9f4;
+  --bg-bottom: #eef1fb;
+  --bg-glow: rgb(150 160 255 / 30%);
+
+  --color-text: #12213f;
+  --color-text-muted: #46557a;
+  --color-accent: #0f65bd;
+  --color-accent-contrast: #ffffff;
+  --color-danger: #b81f37;
+  --color-surface: #ffffff;
+  --color-chart-line: rgb(15 101 189 / 55%);
+  --color-chart-fill: rgb(15 101 189 / 18%);
+
+  --color-sun: #d98b00;
+  --color-rain: #08679f;
+  --weather-icon-filter: none;
+
+  --glass-bg: rgb(255 255 255 / 58%);
+  --glass-bg-hover: rgb(255 255 255 / 88%);
+  --glass-border: rgb(18 33 63 / 13%);
+  --shadow-md: 0 10px 30px rgb(40 62 110 / 12%);
+  --shadow-lg: 0 20px 50px rgb(40 62 110 / 24%);
+}
+
+:root[data-mode='light'][data-theme='clear'] {
+  --bg-top: #aed6ff;
+  --bg-bottom: #e8f6fb;
+  --bg-glow: rgb(255 220 150 / 28%);
+}
+
+:root[data-mode='light'][data-theme='cloudy'] {
+  --bg-top: #c9d4e6;
+  --bg-bottom: #eef1f7;
+  --bg-glow: rgb(255 255 255 / 55%);
+}
+
+:root[data-mode='light'][data-theme='rain'] {
+  --bg-top: #b4cde0;
+  --bg-bottom: #e4eef5;
+  --bg-glow: rgb(90 170 230 / 28%);
+}
+
+:root[data-mode='light'][data-theme='storm'] {
+  --bg-top: #ccc2ea;
+  --bg-bottom: #eeebf8;
+  --bg-glow: rgb(170 130 255 / 28%);
+}

@@ -1,0 +1,19 @@
+/* Mobile trước, mở rộng dần cho Tablet và Desktop */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-gap);
+  width: 100%;
+  max-width: var(--layout-max-width);
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: var(--layout-padding);
+}
+
+.dashboard__main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--layout-gap);
+}

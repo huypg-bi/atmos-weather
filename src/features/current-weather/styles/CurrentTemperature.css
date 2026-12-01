@@ -1,0 +1,17 @@
+.current-temperature {
+  display: flex;
+  align-items: flex-start;
+  font-size: clamp(4.5rem, 10vw, 7rem);
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.current-temperature__unit {
+  margin-top: 0.6em;
+  margin-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-xl);
+  font-weight: 400;
+  letter-spacing: 0;
+}

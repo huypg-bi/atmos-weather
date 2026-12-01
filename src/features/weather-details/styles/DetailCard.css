@@ -1,0 +1,39 @@
+.detail {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 132px;
+}
+
+.detail__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-sm);
+  font-weight: 500;
+}
+
+.detail__title svg {
+  flex-shrink: 0;
+}
+
+.detail__value {
+  font-size: var(--font-2xl);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.detail__unit {
+  margin-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-sm);
+  font-weight: 400;
+}
+
+.detail__note {
+  margin-top: auto;
+  color: var(--color-text-muted);
+  font-size: var(--font-xs);
+}

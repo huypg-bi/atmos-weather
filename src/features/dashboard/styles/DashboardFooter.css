@@ -1,0 +1,10 @@
+.dashboard-footer {
+  padding: var(--space-2) 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-xs);
+  text-align: center;
+}
+
+.dashboard-footer a {
+  text-decoration: underline;
+}

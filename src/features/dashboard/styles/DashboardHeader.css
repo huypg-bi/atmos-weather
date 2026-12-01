@@ -1,0 +1,77 @@
+/* Mobile và Tablet: hàng trên là logo + nút sáng/tối, hàng dưới là tìm kiếm */
+.dashboard-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'brand theme'
+    'search actions';
+  align-items: center;
+  gap: var(--space-3) var(--space-2);
+}
+
+.dashboard-header__brand {
+  display: flex;
+  grid-area: brand;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  font-size: clamp(1rem, 4.4vw, var(--font-lg));
+  white-space: nowrap;
+}
+
+.dashboard-header__logo {
+  flex-shrink: 0;
+  object-fit: contain;
+  /* Bóng nhẹ để mây trắng không chìm vào nền sáng */
+  filter: drop-shadow(0 1px 2px rgb(18 33 63 / 35%));
+}
+
+.dashboard-header__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dashboard-header__search {
+  grid-area: search;
+  min-width: 0;
+}
+
+.dashboard-header__actions {
+  display: flex;
+  grid-area: actions;
+  gap: var(--space-2);
+}
+
+.dashboard-header__theme {
+  grid-area: theme;
+  justify-self: end;
+}
+
+/* Màn hình rất hẹp: các nút xuống hàng riêng để ô tìm kiếm đủ rộng */
+@media (max-width: 359px) {
+  .dashboard-header {
+    grid-template-areas:
+      'brand theme'
+      'search search'
+      'actions actions';
+  }
+
+  .dashboard-header__actions {
+    justify-content: flex-end;
+  }
+}
+
+/* Desktop: tất cả trên một hàng */
+@media (min-width: 900px) {
+  .dashboard-header {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: 'brand search actions theme';
+    gap: var(--space-4);
+  }
+
+  .dashboard-header__search {
+    justify-self: center;
+    width: 100%;
+    max-width: 440px;
+  }
+}

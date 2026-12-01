@@ -1,0 +1,22 @@
+/* Ba cột: thứ - icon (luôn ở giữa) - nhiệt độ */
+.daily-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 62px;
+  padding: 0 var(--space-1);
+  font-size: var(--font-md);
+}
+
+.daily-item__temperature {
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .daily-item {
+    padding: 0 var(--space-4);
+    font-size: 1.125rem;
+  }
+}

@@ -1,0 +1,7 @@
+.location-notice {
+  padding: var(--space-3) var(--space-4);
+  background: var(--glass-bg);
+  border-left: 3px solid var(--color-sun);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-sm);
+}

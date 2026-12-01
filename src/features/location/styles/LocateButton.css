@@ -1,0 +1,18 @@
+.locate-button {
+  display: grid;
+  place-items: center;
+  width: var(--control-height);
+  height: var(--control-height);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  transition: background var(--transition);
+}
+
+.locate-button:hover:not(:disabled) {
+  background: var(--glass-bg-hover);
+}
+
+.locate-button:disabled {
+  cursor: wait;
+}
