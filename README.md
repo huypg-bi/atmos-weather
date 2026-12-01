@@ -7,8 +7,10 @@
 - Tự động định vị khi mở web; mặc định **TP. Hồ Chí Minh** nếu bị từ chối hoặc lỗi.
 - Tìm kiếm thành phố có gợi ý, lưu danh sách yêu thích vào `localStorage`.
 - Chuyển nhanh đơn vị °C / °F (được ghi nhớ).
-- Thời tiết hiện tại kèm video theo thời tiết và buổi trong ngày.
+- Thời tiết hiện tại kèm video theo thời tiết và buổi trong ngày (buổi tối đến 22h, sau đó là đêm).
+- Video chủ đề ngày lễ theo giờ Việt Nam: Tết Âm lịch (giao thừa đến 9h sáng mùng 1), Trung thu (15/8 âm lịch), Noel (25/12).
 - Dự báo 24 giờ (biểu đồ nhiệt độ) và 7 ngày tới.
+- Tự cập nhật thời tiết ngầm mỗi 15 phút và khi mở lại tab, không cần tải lại trang.
 - Hiển thị tên phường/xã, tỉnh thành của vị trí hiện tại.
 - Chế độ sáng / tối (mặc định theo hệ thống, được ghi nhớ).
 - Thông số chi tiết: độ ẩm, gió, UV, tầm nhìn, áp suất, mây, lượng mưa, mặt trời mọc/lặn (trên mobile bấm "Xem thêm" để mở).
