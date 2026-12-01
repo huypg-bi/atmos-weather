@@ -1,20 +1,47 @@
+/* Thẻ hẹp (mobile, tablet): la bàn nằm giữa, dưới tốc độ gió */
 .wind-compass {
-  position: absolute;
-  right: var(--space-3);
-  bottom: 40px;
+  position: relative;
   display: grid;
+  flex-shrink: 0;
   place-items: center;
-  width: 52px;
-  height: 52px;
+  align-self: center;
+  width: 68px;
+  height: 68px;
   border: 1px solid var(--glass-border);
   border-radius: 50%;
 }
 
-.wind-compass__north {
+.wind-compass__point {
   position: absolute;
-  top: 1px;
   color: var(--color-text-muted);
-  font-size: 0.5625rem;
+  font-size: 0.625rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.wind-compass__point--north {
+  top: 4px;
+  left: 50%;
+  color: var(--color-text);
+  transform: translateX(-50%);
+}
+
+.wind-compass__point--east {
+  top: 50%;
+  right: 5px;
+  transform: translateY(-50%);
+}
+
+.wind-compass__point--south {
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.wind-compass__point--west {
+  top: 50%;
+  left: 5px;
+  transform: translateY(-50%);
 }
 
 .wind-compass__arrow {
@@ -22,8 +49,16 @@
   transition: transform 0.6s ease;
 }
 
-@media (max-width: 359px) {
+/* Thẻ đủ rộng: la bàn nằm bên phải, chữ ghi chú chừa chỗ cho nó */
+@container (min-width: 200px) {
   .wind-compass {
-    display: none;
+    position: absolute;
+    top: 50%;
+    right: var(--space-3);
+    transform: translateY(-50%);
+  }
+
+  .detail--wind .detail__note {
+    padding-right: 68px;
   }
 }

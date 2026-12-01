@@ -7,6 +7,7 @@ import WindCompass from './WindCompass'
 export default function WindCard({ speed, degrees }) {
   return (
     <DetailCard
+      className="detail--wind"
       icon={Wind}
       title="Gió"
       value={formatNumber(speed, 1)}

@@ -37,3 +37,8 @@
   color: var(--color-text-muted);
   font-size: var(--font-xs);
 }
+
+/* Cho la bàn tự đổi bố cục theo bề rộng thẻ gió */
+.detail--wind {
+  container-type: inline-size;
+}
